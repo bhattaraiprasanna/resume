@@ -1,4 +1,4 @@
-import { Github, Linkedin, Mail, MapPin, Phone } from "lucide-react";
+import { BookUser, Github, Linkedin, Mail, MapPin, Phone } from "lucide-react";
 import { PrintButton } from "@/components/print-button";
 import { DownloadButtons } from "@/components/download-buttons";
 
@@ -20,6 +20,13 @@ export default function Home() {
                 +977 9841028722
               </a>
             </div>
+            <div className="flex items-center gap-1">
+              <BookUser className="h-4 w-4" />
+              <a href="tel:+9779841028722" className="hover:text-blue-600">
+                Passport No: PA5068325
+              </a>
+            </div>
+            
             <div className="flex items-center gap-1">
               <Mail className="h-4 w-4" />
               <a
@@ -75,6 +82,12 @@ export default function Home() {
           <h2 className="text-lg font-bold text-gray-900 border-b border-gray-300 pb-1 mb-3">
             EDUCATION
           </h2>
+          <h3 className="font-semibold text-gray-800">
+            English Language Proficiency (2026)
+          </h3>
+          <p className="text-gray-700">
+            Pearson Test of English (PTE Academic) | Overall Score: 78
+          </p>
           <h3 className="font-semibold text-gray-800">
             Bachelor of Engineering in Computer Engineering (September 2019- August 2025)
           </h3>
