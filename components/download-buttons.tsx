@@ -22,8 +22,8 @@ export function DownloadButtons() {
         img.height = icon.clientHeight || 16
         img.style.display = "inline-block"
         img.style.verticalAlign = "middle"
-        img.style.marginRight = "4px"
-        img.style.marginBottom = "2px"
+
+        img.style.marginBottom = "-10px"
         icon.replaceWith(img)
       })
     )

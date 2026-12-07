@@ -36,7 +36,7 @@ export default function Home() {
                 prasannabhattarai10@gmail.com
               </a>
             </div>
-            <div className="flex items-center gap-1">
+            {/*<div className="flex items-center gap-1">
               <Github className="h-4 w-4" />
               <a
                 href="https://github.com/bhattaraiprasanna"
@@ -46,8 +46,8 @@ export default function Home() {
               >
                 github.com/bhattaraiprasanna
               </a>
-            </div>
-            <div className="flex items-center gap-1">
+            </div> */}
+             <div className="flex items-center gap-1">
               <Linkedin className="h-4 w-4" />
               <a
                 href="https://www.linkedin.com/in/prasanna-bhattarai-47a396329"
@@ -57,7 +57,7 @@ export default function Home() {
               >
                 linkedin.com/in/prasanna-bhattarai-47a396329
               </a>
-            </div>
+            </div> 
             <div className="flex items-center gap-1">
               <MapPin className="h-4 w-4" />
               <span>Pokhara, Nepal</span>
