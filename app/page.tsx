@@ -20,12 +20,12 @@ export default function Home() {
                 +977 9841028722
               </a>
             </div>
-            <div className="flex items-center gap-1">
+            {/*<div className="flex items-center gap-1">
               <BookUser className="h-4 w-4" />
               <a href="tel:+9779841028722" className="hover:text-blue-600">
                 Passport No: PA5068325
               </a>
-            </div>
+            </div> */}
             
             <div className="flex items-center gap-1">
               <Mail className="h-4 w-4" />
@@ -83,12 +83,6 @@ export default function Home() {
             EDUCATION
           </h2>
           <h3 className="font-semibold text-gray-800">
-            English Language Proficiency (2026)
-          </h3>
-          <p className="text-gray-700">
-            Pearson Test of English (PTE Academic) | Overall Score: 78
-          </p>
-          <h3 className="font-semibold text-gray-800">
             Bachelor of Engineering in Computer Engineering (September 2019- August 2025)
           </h3>
           <p className="text-gray-700">
@@ -123,10 +117,10 @@ export default function Home() {
               <span className="font-semibold">Backend Technologies:</span>{" "}
                <span>Node.js, Python</span>
             </li> 
-            <li>
+            {/* <li>
               <span className="font-semibold">UI/UX & Tools:</span>{" "}
                 <span>Figma, ShadCN, Lucide Icons, Responsive Design, GitHub</span>
-            </li>
+            </li> */}
           </ul>
         </section>
 
